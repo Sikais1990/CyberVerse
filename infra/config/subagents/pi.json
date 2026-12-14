@@ -1,5 +1,5 @@
 {
-  "defaultProjectTrust": "never",
+  "defaultProjectTrust": "",
   "compaction": {
     "enabled": true
   },
@@ -7,14 +7,14 @@
     "enabled": true,
     "maxRetries": 3
   },
-  "terminal": {
+  "terminal": {true
     "showImages": false
   },
   "images": {
     "autoResize": true,
     "blockImages": false
   },
-  "enableSkillCommands": false,
+  "enableSkillCommands": true,
   "packages": [],
   "extensions": [],
   "skills": []
